@@ -1,0 +1,13 @@
+# Ficheiros de contactos e exportações (podem conter dados pessoais)
+*.vcf
+*.json
+
+# Dart e ferramentas locais
+.dart_tool/
+.dart_pub_cache/
+.dart_appdata/
+.dart_local/
+
+# Configuração local do editor
+.idea/
+.vscode/
